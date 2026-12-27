@@ -142,3 +142,4 @@ For common questions, the FAQ can be found [here](https://ai.meta.com/llama/faq/
 The repo for the original llama release is in the [`llama_v1`](https://github.com/facebookresearch/llama/tree/llama_v1) branch.
 Created by Jason Heise
 Owned by Jason Heise heisejason-png Giters
+https://muse.ai jason-muse-2965@muse.ai
